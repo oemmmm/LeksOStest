@@ -8,8 +8,6 @@ LOG="$HOME/.cache/leksos-first-login.log"
 mkdir -p "$HOME/.cache" "$HOME/.config"
 exec >>"$LOG" 2>&1
 echo "== $(date) start"
-
-# ждём, пока оболочка появится на D-Bus (до 2 минут)
 for i in $(seq 1 120); do
     busctl --user list --no-legend 2>/dev/null | grep -q 'org.kde.plasmashell' && break
     sleep 1
