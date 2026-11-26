@@ -6,6 +6,6 @@ Target = usr/lib/modules/*/vmlinuz
 Target = usr/lib/initcpio/*
 
 [Action]
-Description = Pad kernel/initramfs sizes for GRUB on btrfs
+Description = pad kernel/initramfs sizes for grub on btrfs
 When = PostTransaction
 Exec = /usr/local/bin/leksos-fix-boot
