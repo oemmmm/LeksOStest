@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
-D1="$HOME/leksos-test.qcow2"     # установленная система (GDM, Budgie, ext4)
-D2="$HOME/leksos-test2.qcow2"    # диск для проверки файловых систем
+D1="$HOME/leksos-test.qcow2"
+D2="$HOME/leksos-test2.qcow2"
 ISO=$(ls -t "$HOME"/LeksOS/out/leksos-*.iso 2>/dev/null | head -1 || true)
 OVMF=/usr/share/edk2/x64
 OPTS=(-enable-kvm -cpu host -m 4G -smp 4 -vga virtio)
